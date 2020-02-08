@@ -1,5 +1,4 @@
-# DP
-- BOJ
+# BOJ
 
 | 문제번호 | 문제 |코드링크 | 풀이링크 |
 | --- | --- | --- | --- |
@@ -14,7 +13,7 @@
 [BOJ-10942-problem]: https://www.acmicpc.net/problem/10942
 [BOJ-10942-code]: https://github.com/fpdjsns/Algorithm/blob/master/BOJ/DP/10942.%ED%8C%B0%EB%A6%B0%EB%93%9C%EB%A1%AC%3F.cpp
 
-- Algospot
+# Algospot
 
 | 문제 ID | 문제 | 코드링크 | 풀이링크 |
 | --- | --- | --- | --- |
@@ -23,7 +22,8 @@
 [ALGOSPOT-ASYMTILING-problem]: https://algospot.com/judge/problem/read/ASYMTILING
 [ALGOSPOT-ASYMTILING-code]: https://github.com/fpdjsns/Algorithm/blob/master/algospot/ASYMTILING.cpp
 [ALGOSPOT-ASYMTILING-solve]: https://withhamit.tistory.com/202
-- Leetcode
+
+# Leetcode
 
 | 문제번호 | 문제 | 난이도 | 코드링크 | 풀이링크 |
 | --- | --- | --- | --- | --- |
