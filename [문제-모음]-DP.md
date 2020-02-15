@@ -58,4 +58,4 @@
 
 
 [HACKERRANK-LargestPyramid-problem]: https://www.hackerrank.com/contests/hourrank-23/challenges/largest-pyramid/problem
-[HACKERRANK-LargestPyramid-code]: https://github.com/fpdjsns/Algorithm/blob/master/leetcode/medium/1186.%20Maximum%20Subarray%20Sum%20with%20One%20Deletion.cpp
+[HACKERRANK-LargestPyramid-code]: https://github.com/fpdjsns/Algorithm/blob/master/hackerrank/medium/Largest%20Pyramid.cpp
