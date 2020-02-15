@@ -54,8 +54,9 @@
 
 | 문제 | 코드링크 | 풀이링크 |
 | --- | --- | --- |
-| [Largest Pyramid][HACKERRANK-LargestPyramid-problem] | [코드][HACKERRANK-LargestPyramid-code] | 풀이 |
+| [Largest Pyramid][HACKERRANK-LargestPyramid-problem] | [코드][HACKERRANK-LargestPyramid-code] | [풀이][HACKERRANK-LargestPyramid-solve] |
 
 
 [HACKERRANK-LargestPyramid-problem]: https://www.hackerrank.com/contests/hourrank-23/challenges/largest-pyramid/problem
 [HACKERRANK-LargestPyramid-code]: https://github.com/fpdjsns/Algorithm/blob/master/hackerrank/medium/Largest%20Pyramid.cpp
+[HACKERRANK-LargestPyramid-solve]: https://withhamit.tistory.com/326
