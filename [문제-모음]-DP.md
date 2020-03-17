@@ -30,12 +30,16 @@
 
 | 문제번호 | 문제 | 난이도 | 코드링크 | 풀이링크 |
 | --- | --- | --- | --- | --- |
+| 139| [Word Break][LEETCODE-139-problem] | medium | [코드][LEETCODE-139-code] | [풀이][LEETCODE-139-solve] |
 | 368 | [Largest Divisible Subset][LEETCODE-368-problem] | medium | [코드][LEETCODE-368-code] | [풀이][LEETCODE-368-solve] |
 | 518 | [Coin Change 2][LEETCODE-518-problem] | medium | [코드][LEETCODE-518-code] | 풀이 |
 | 1048 | [Longest String Chain][LEETCODE-1048-problem] | medium | [코드][LEETCODE-1048-code] | [풀이][LEETCODE-1048-solve] |
 | 1155 | [Number of Dice Rolls With Target Sum][LEETCODE-1155-problem] | medium | [코드][LEETCODE-1155-code] | [풀이][LEETCODE-1155-solve] |
 | 1186 | [Maximum Subarray Sum with One Deletion][LEETCODE-1155-problem] | medium | [코드][LEETCODE-1186-code] | [풀이][LEETCODE-1186-solve] |
 
+[LEETCODE-139-problem]: https://leetcode.com/problems/word-break/
+[LEETCODE-139-code]: https://github.com/fpdjsns/Algorithm/blob/master/leetcode/medium/139.%20Word%20Break.cpp
+[LEETCODE-139-solve]: https://withhamit.tistory.com/341
 [LEETCODE-368-problem]: https://leetcode.com/problems/largest-divisible-subset/
 [LEETCODE-368-code]: https://github.com/fpdjsns/Algorithm/blob/master/leetcode/medium/368.%20Largest%20Divisible%20Subset.cpp
 [LEETCODE-368-solve]: https://withhamit.tistory.com/315
