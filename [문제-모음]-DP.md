@@ -67,3 +67,12 @@
 [HACKERRANK-LargestPyramid-problem]: https://www.hackerrank.com/contests/hourrank-23/challenges/largest-pyramid/problem
 [HACKERRANK-LargestPyramid-code]: https://github.com/fpdjsns/Algorithm/blob/master/hackerrank/medium/Largest%20Pyramid.cpp
 [HACKERRANK-LargestPyramid-solve]: https://withhamit.tistory.com/326
+
+# Codejam - kickstart
+
+| 연도 | 문제 | 점수 | 코드링크 | 풀이링크 |
+| --- | --- | --- | --- | --- |
+| 2020 | [Plates][KICKSTART-Plates-problem] | 9/15 | [코드][KICKSTART-Plates-code] | 풀이 |
+
+[KICKSTART-Plates-problem]: https://codingcompetitions.withgoogle.com/kickstart/round/000000000019ffc7/00000000001d40bb
+[KICKSTART-Plates-code]: https://github.com/fpdjsns/Algorithm/blob/master/codejam/kickstart/2020/roundA/2.%20Plates.cpp
