@@ -75,7 +75,8 @@
 
 | 연도 | 문제 | 점수 | 코드링크 | 풀이링크 |
 | --- | --- | --- | --- | --- |
-| 2020 | [Plates][KICKSTART-Plates-problem] | 9/15 | [코드][KICKSTART-Plates-code] | 풀이 |
+| 2020 | [Plates][KICKSTART-Plates-problem] | 9/15 | [코드][KICKSTART-Plates-code] | [풀이][KICKSTART-Plates-solve] |
 
 [KICKSTART-Plates-problem]: https://codingcompetitions.withgoogle.com/kickstart/round/000000000019ffc7/00000000001d40bb
 [KICKSTART-Plates-code]: https://github.com/fpdjsns/Algorithm/blob/master/codejam/kickstart/2020/roundA/2.%20Plates.cpp
+[KICKSTART-Plates-solve]: https://withhamit.tistory.com/345
