@@ -2,7 +2,7 @@
 
 - 공백 입력
 
-```
+```cpp
 string str;
 getline(cin, str);
 ```
