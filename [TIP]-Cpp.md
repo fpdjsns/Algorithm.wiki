@@ -1,17 +1,16 @@
 # String
-## scanf로 입력받기
-### problem
+
+- 공백 입력
+
+```
+string str;
+getline(cin, str);
+```
+
+- scanf로 입력받기
 ```cpp
 vector<string> s;
-```
-```txt
-# input
-abc
-def
-ghi
-```
-### solve
-```cpp
+
 vector<string> arr(N);
 for (int i=0; i<N; i++){
   char s[101]; // max = 100
