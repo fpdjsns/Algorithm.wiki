@@ -18,3 +18,8 @@ for (int i=0; i<N; i++){
   arr[i] = string(s);
 }
 ```
+
+- 문자열 s[i~] 부분문자열 가져오기
+```cpp
+string newStr = str.c_str() + i;
+```
